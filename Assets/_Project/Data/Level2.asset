@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282c94bb61e8ba04fadfb7fdf1741448, type: 3}
+  m_Name: Level2
+  m_EditorClassIdentifier: PortCrane.Runtime::PortCrane.LevelConfig
+  levelIndex: 2
+  displayName: Operational Training
+  sceneName: Level02_Operational
+  briefing: "Cluttered storage yard. Three containers to move around parked stacks.\n\n\u2022
+    Inspect the spreader, cargo and landing area. Something is not right: find it,
+    report it, resolve it.\n\u2022 There is one more safety hazard somewhere in the
+    yard.\n\u2022 Keep yourself and every load out of the red restricted area.\n\nPlace
+    within 0.5 m. Swing limit 10\xB0. Pass mark 75."
+  hints: 1
+  placementTolerance: 0.5
+  yawTolerance: 5
+  swingWarning: 10
+  passScore: 75
+  transfers:
+  - cargoId: B1
+    zoneId: B1
+  - cargoId: B2
+    zoneId: B2
+  - cargoId: B3
+    zoneId: B3
+  wind: 0
+  windDirection: {x: 1, y: 0, z: 0}
+  windMean: 0.12
+  windGust: 0.12
+  windSeed: 7

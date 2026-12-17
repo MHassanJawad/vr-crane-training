@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282c94bb61e8ba04fadfb7fdf1741448, type: 3}
+  m_Name: Level3
+  m_EditorClassIdentifier: PortCrane.Runtime::PortCrane.LevelConfig
+  levelIndex: 3
+  displayName: Readiness Assessment
+  sceneName: Level03_Assessment
+  briefing: "Wind-exposed berth. Four containers into narrow bays beside stacked
+    cargo. No arrows.\n\n\u2022 Complete all inspections. Expect more than one hazard.\n\u2022
+    Watch the wind flag and the load. Correct for drift before lowering.\n\u2022
+    Stay clear of the red restricted area.\n\nPlace within 0.25 m. Swing limit 8\xB0.
+    Pass mark 80."
+  hints: 2
+  placementTolerance: 0.25
+  yawTolerance: 5
+  swingWarning: 8
+  passScore: 80
+  transfers:
+  - cargoId: C1
+    zoneId: C1
+  - cargoId: C2
+    zoneId: C2
+  - cargoId: C3
+    zoneId: C3
+  - cargoId: C4
+    zoneId: C4
+  wind: 1
+  windDirection: {x: 1, y: 0, z: 0.25}
+  windMean: 0.09
+  windGust: 0.07
+  windSeed: 7

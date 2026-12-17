@@ -1,0 +1,27 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ll]ogs/
+/[Oo]bj/
+/[Uu]ser[Ss]ettings/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.slnx
+*.apk
+*.keystore
+.utmp/
+.vs/
+.vscode/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Local working notes and agent files (AGENTS.md is the shared handoff)
+/CLAUDE.md
+/PROGRESS.md
+/.claude/
+/Port_Crane_Implementation_Plan.md
+/Port_Crane_Master_Prompt.md
+
+# Original model delivery; the FBX files in use are in Assets/_Project/Models/Blender
+/VR_Port_Crane_Unity/
+/VR_Port_Crane_Unity.zip

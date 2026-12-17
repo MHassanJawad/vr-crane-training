@@ -1,0 +1,3 @@
+{ "name": "PortCrane.Editor", "rootNamespace": "PortCrane.EditorTools",
+  "references": ["PortCrane.Runtime","Unity.InputSystem","Unity.TextMeshPro","Unity.XR.Interaction.Toolkit","Unity.XR.CoreUtils","Unity.XR.Management","Unity.XR.Management.Editor","Unity.XR.OpenXR","Unity.XR.OpenXR.Editor","Unity.XR.OpenXR.Features.MetaQuestSupport","Unity.XR.OpenXR.Features.OculusQuestSupport","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime","UnityEngine.UI"],
+  "includePlatforms": ["Editor"] }

@@ -1,0 +1,3 @@
+{ "name": "PortCrane.Tests.PlayMode", "references": ["PortCrane.Runtime","UnityEngine.TestRunner","UnityEditor.TestRunner","Unity.InputSystem","UnityEngine.UI"],
+  "includePlatforms": [], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS","UNITY_EDITOR"] }

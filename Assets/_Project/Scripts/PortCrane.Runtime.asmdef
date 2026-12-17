@@ -1,0 +1,3 @@
+{ "name": "PortCrane.Runtime", "rootNamespace": "PortCrane",
+  "references": ["Unity.InputSystem","Unity.TextMeshPro","Unity.XR.Interaction.Toolkit","Unity.XR.CoreUtils","Unity.XR.Management","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime","UnityEngine.UI"],
+  "autoReferenced": true }

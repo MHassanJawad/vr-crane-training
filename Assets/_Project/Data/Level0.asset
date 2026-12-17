@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282c94bb61e8ba04fadfb7fdf1741448, type: 3}
+  m_Name: Level0
+  m_EditorClassIdentifier: PortCrane.Runtime::PortCrane.LevelConfig
+  levelIndex: 0
+  displayName: Crane Sandbox
+  sceneName: CraneSandbox
+  briefing: Physics test area.
+  hints: 0
+  placementTolerance: 0.75
+  yawTolerance: 5
+  swingWarning: 15
+  passScore: 0
+  transfers:
+  - cargoId: T1
+    zoneId: T1
+  - cargoId: T2
+    zoneId: T2
+  wind: 0
+  windDirection: {x: 1, y: 0, z: 0}
+  windMean: 0.12
+  windGust: 0.12
+  windSeed: 7
